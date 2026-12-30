@@ -18,7 +18,7 @@
   },
   "overrides": {
     "eslint": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.25"
     },
     "eslint-plugin-react-hooks": {
       "eslint": "^10.0.0"
